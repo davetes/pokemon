@@ -1,0 +1,14 @@
+C:\Users\hp\Downloads\2018class\elective\pokemon\bin\Debug\net10.0\pokemon.exe
+C:\Users\hp\Downloads\2018class\elective\pokemon\bin\Debug\net10.0\pokemon.deps.json
+C:\Users\hp\Downloads\2018class\elective\pokemon\bin\Debug\net10.0\pokemon.runtimeconfig.json
+C:\Users\hp\Downloads\2018class\elective\pokemon\bin\Debug\net10.0\pokemon.dll
+C:\Users\hp\Downloads\2018class\elective\pokemon\bin\Debug\net10.0\pokemon.pdb
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.AssemblyInfo.cs
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.dll
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\refint\pokemon.dll
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.pdb
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\pokemon.genruntimeconfig.cache
+C:\Users\hp\Downloads\2018class\elective\pokemon\obj\Debug\net10.0\ref\pokemon.dll
